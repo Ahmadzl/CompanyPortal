@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f5f7fb">
+
+    <title>Company Portal | Workspace</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-shell">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <div class="brand">
+                <div class="brand-icon">◆</div>
+
+                <div class="brand-text">
+                    <h1>Company Portal</h1>
+                    <span>Workspace Dashboard</span>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <span class="workspace-badge">
+                    <span class="status-dot"></span>
+                    Company Workspace
+                </span>
+            </div>
+
+        </header>
+
+        <main class="main-content">
+
+            <!-- WELCOME -->
+            <section class="welcome-section">
+
+                <div>
+                    <span class="eyebrow">YOUR WORKSPACE</span>
+
+                    <h2>Everything you need, in one place.</h2>
+
+                    <!-- <p>
+                        Access your company applications,
+                        manage daily tasks and streamline
+                        your workflow.
+                    </p> -->
+                </div>
+
+                <div class="welcome-decoration">◆</div>
+
+            </section>
+
+            <!-- SEARCH -->
+            <section class="toolbar">
+
+                <div class="toolbar-info">
+                    <h3>Applications</h3>
+                    <p>
+                        <span id="appCount">9</span>
+                        available tools
+                    </p>
+                </div>
+
+                <div class="search-box">
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="2">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="m20 20-4-4"></path>
+                    </svg>
+
+                    <input
+                        type="search"
+                        id="appSearch"
+                        placeholder="Search applications..."
+                        autocomplete="off"
+                        aria-label="Search applications">
+                </div>
+
+            </section>
+
+            <!-- WAREHOUSE & LOGISTICS -->
+            <section class="app-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>Warehouse & Logistics</h3>
+                        <p>Tools for daily warehouse operations</p>
+                    </div>
+                    <span class="section-count">2 tools</span>
+                </div>
+
+                <div class="applications-grid">
+
+                    <a href="http://192.168.1.110:8080"
+                       class="app-card"
+                       data-search="warehouse report incidents logistics">
+
+                        <div class="card-top">
+                            <div class="app-icon blue">📦</div>
+                            <span class="card-arrow">↗</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h4>Warehouse Report</h4>
+                            <p>Report and manage warehouse incidents</p>
+                        </div>
+
+                        <div class="card-bottom">
+                            <span>Warehouse</span>
+                            <span>Open application →</span>
+                        </div>
+
+                    </a>
+
+                    <a href="https://ahmadzl.github.io/CMR/"
+                       class="app-card"
+                       data-search="cmr generator transport shipping logistics documents">
+
+                        <div class="card-top">
+                            <div class="app-icon orange">🚚</div>
+                            <span class="card-arrow">↗</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h4>CMR Generator</h4>
+                            <p>Create and manage CMR transport documents</p>
+                        </div>
+
+                        <div class="card-bottom">
+                            <span>Transport</span>
+                            <span>Open application →</span>
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- DOCUMENTS & LABELS -->
+            <section class="app-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>Documents & Labels</h3>
+                        <p>Create, convert and manage documents</p>
+                    </div>
+                    <span class="section-count">5 tools</span>
+                </div>
+
+                <div class="applications-grid">
+
+                    <a href="https://ahmadzl.github.io/Invoice-Generator-Tool/"
+                       class="app-card"
+                       data-search="invoice generator billing finance">
+
+                        <div class="card-top">
+                            <div class="app-icon purple">🧾</div>
+                            <span class="card-arrow">↗</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h4>Invoice Generator</h4>
+                            <p>Create and manage professional invoices</p>
+                        </div>
+
+                        <div class="card-bottom">
+                            <span>Documents</span>
+                            <span>Open application →</span>
+                        </div>
+
+                    </a>
+
+                    <a href="https://ahmadzl.github.io/PDF-Label-Converter/"
+                       class="app-card"
+                       data-search="pdf label converter a4 shipping 10 20">
+
+                        <div class="card-top">
+                            <div class="app-icon teal">📑</div>
+                            <span class="card-arrow">↗</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h4>PDF Label Converter</h4>
+                            <p>Convert A4 shipping labels to 10 × 20 cm</p>
+                        </div>
+
+                        <div class="card-bottom">
+                            <span>Labels</span>
+                            <span>Open application →</span>
+                        </div>
+
+                    </a>
+
+                    <a href="https://ahmadzl.github.io/PDF-Label-Resizer/"
+                       class="app-card"
+                       data-search="pdf label resizer resize 8 18 shipping">
+
+                        <div class="card-top">
+                            <div class="app-icon pink">📐</div>
+                            <span class="card-arrow">↗</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h4>PDF Label Resizer</h4>
+                            <p>Resize shipping labels to 8 × 18 cm</p>
+                        </div>
+
+                        <div class="card-bottom">
+                            <span>Labels</span>
+                            <span>Open application →</span>
+                        </div>
+
+                    </a>
+
+                    <a href="http://192.168.1.110:5001"
+                       class="app-card"
+                       data-search="pdf signature manager sign documents">
+
+                        <div class="card-top">
+                            <div class="app-icon indigo">✍️</div>
+                            <span class="card-arrow">↗</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h4>PDF Signature Manager</h4>
+                            <p>Sign and manage PDF documents</p>
+                        </div>
+
+                        <div class="card-bottom">
+                            <span>Documents</span>
+                            <span>Open application →</span>
+                        </div>
+
+                    </a>
+
+                    <a href="https://ahmadzl.github.io/Label/"
+                       class="app-card"
+                       data-search="label printer pallet printing 10 20">
+
+                        <div class="card-top">
+                            <div class="app-icon green">🏷️</div>
+                            <span class="card-arrow">↗</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h4>Label Printer</h4>
+                            <p>Create and print 10 × 20 cm pallet labels</p>
+                        </div>
+
+                        <div class="card-bottom">
+                            <span>Printing</span>
+                            <span>Open application →</span>
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- MANAGEMENT & PLANNING -->
+            <section class="app-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>Management & Planning</h3>
+                        <p>Organize your work and customer information</p>
+                    </div>
+                    <span class="section-count">2 tools</span>
+                </div>
+
+                <div class="applications-grid">
+
+                    <a href="https://ahmadzl.github.io/WeeklyPlanner/"
+                       class="app-card"
+                       data-search="weekly work planner schedule planning calendar">
+
+                        <div class="card-top">
+                            <div class="app-icon amber">📅</div>
+                            <span class="card-arrow">↗</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h4>Weekly Work Planner</h4>
+                            <p>Plan and organize your weekly work schedule</p>
+                        </div>
+
+                        <div class="card-bottom">
+                            <span>Planning</span>
+                            <span>Open application →</span>
+                        </div>
+
+                    </a>
+
+                    <a href="https://ahmadzl.github.io/Customer-Manager/"
+                       class="app-card"
+                       data-search="customer info manager information contacts">
+
+                        <div class="card-top">
+                            <div class="app-icon cyan">👥</div>
+                            <span class="card-arrow">↗</span>
+                        </div>
+
+                        <div class="card-content">
+                            <h4>Customer Info</h4>
+                            <p>Search and manage customer information</p>
+                        </div>
+
+                        <div class="card-bottom">
+                            <span>Customers</span>
+                            <span>Open application →</span>
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- NO RESULTS -->
+            <div id="noResults" class="no-results" hidden>
+                <div>🔎</div>
+                <h3>No applications found</h3>
+                <p>Try searching with a different keyword.</p>
+            </div>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <span>◆ Company Portal</span>
+            <span>Company Internal Applications</span>
+        </footer>
+
+    </div>
+
+</body>
+</html>
